@@ -1,0 +1,29 @@
+node_modules/
+dist/
+prisma/dev.db
+prisma/dev.db-journal
+uploads/
+.env
+@"
+
+# Android / Gradle
+.gradle/
+**/build/
+local.properties
+*.iml
+
+# Kotlin / Android Studio
+.kotlin/
+.idea/
+*.log
+
+# Backend Node / Nest
+backend/node_modules/
+backend/dist/
+backend/.env
+backend/.env.*
+
+# Sistema
+.DS_Store
+Thumbs.db
+"@ | Add-Content .gitignore
